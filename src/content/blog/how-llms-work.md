@@ -1,5 +1,5 @@
 ---
-title: "𝗛𝗮𝗱𝗮𝗮 𝗿𝗮𝗯𝘁𝗶𝗱 𝗶𝗻𝗮𝗮 𝗸𝗮 𝗳𝗶𝗶𝗰𝗻𝗮𝗮𝘁𝗶𝗱 𝗮𝘃𝗲𝗿𝗮𝗴𝗲 𝗔𝗜 𝘂𝘀𝗲𝗿 𝗮𝗺𝗮 𝗾𝗼𝗳 𝗰𝗮𝗮𝗱𝗶 𝗲𝗵 𝗼𝗼 𝗖𝗵𝗮𝘁𝗚𝗣𝗧 𝗰𝗮𝗮𝗱𝗶 𝘄𝗮𝘂 𝘄𝗲𝗲𝘆𝗱𝗶𝗶𝘆𝗼, 𝗾𝗼𝗿𝗮𝗮𝗹𝗸𝗮𝗮𝗻 𝗮𝗾𝗿𝗶𝘀𝗼."
+title: "Hadaa rabtid inaa ka fiicnaatid average AI user ama qof caadi eh oo ChatGPT caadi wau weeydiiyo, qoraalkaan aqriso."
 description: "Qoraalkan waxaan ku sharaxayaa si fudud waxa ay yihiin LLMs (sida ChatGPT), sida ay u qiyaasaan ereyada xiga, waxa tokens yihiin, iyo waxa loola jeedo context window."
 pubDate: "Mar 15 2026"
 heroImage: "../../assets/llm-explainer.png"
@@ -7,17 +7,15 @@ heroImage: "../../assets/llm-explainer.png"
 
 ![LLM explainer](../../assets/llm-explainer.png)
 
-<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@abdinajibmohamed12/video/7621963670188330260" data-video-id="7621963670188330260" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@abdinajibmohamed12" href="https://www.tiktok.com/@abdinajibmohamed12?refer=embed">@abdinajibmohamed12</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
-
 ChatGPT iyo AI-yada lamidka eh waxaa la dhahaa Large Language Models (LLMs).
 
-## 𝗦𝗶 𝗳𝘂𝗱𝘂𝗱 𝘀𝗶𝗱𝗲𝗲 𝘂𝘀𝗵𝗮𝗾𝗲𝗲𝘆𝗮𝗮𝗻?
+## Si fudud sidee ushaqeeyaan?
 
 LLMs-ka waxa lee sameeyaan, markaa qoraal uqortid, waxee qiyasayaan ereyadaan laguu sooqoray maxaa ku xigi jiray caadiyaan.
 
 **Tusaale:** Hadaa AI uqortid:
 
-> "𝗰𝗮𝗮𝘀𝗶𝗺𝗮𝗱𝗮 𝘀𝗼𝗺𝗮𝗹𝗶𝗮 𝗺𝗮𝗴𝗮𝗰𝗲𝗲𝗱 "
+> "caasimada somalia magaceed "
 
 AI-ga waxuu heestaa data badan oo lagu tababaray, badana waxaa kala dageen internetka. Waxuu sameenaa list oo ereyo eh uu ka soo dhex helay datadii lagu traingareeyay.
 
@@ -46,7 +44,7 @@ Markaas ayuu dhahaa:
 
 Uma baahnid inaa ML engineer noqotid si aad u fahamtid. Marka LLM maqashid, maskaxda ha kaaga soo dhacdo: **waxaa lee qiyaasaa ereygaan ereyga ku xigo**, maaha iney sida bani-aadamka jumlad dhameestiran u akhrinayaan oo fahmayaan.
 
-## 𝗧𝗼𝗸𝗲𝗻𝘀
+## Tokens
 
 Kor waxaan aad u isticmaalayay ereyga "erey", markaan sharxaayey LLMs; lkn sida saxda ah waxaa la dhahaa **token**.
 
@@ -57,3 +55,5 @@ Hadaa rabtid inaad aragtid ChatGPT tokenization suu u sameeyo, ka fiiri:
 - <a href="https://platform.openai.com/tokenizer" style="color: #00ccff; text-decoration: none;">https://platform.openai.com/tokenizer</a>
 
 Halkaas waxaad ku arkeysaa qoraal kasta in tokens loo kala jabinayo.
+
+<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@abdinajibai/video/7621963670188330260" data-video-id="7621963670188330260" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@abdinajibai" href="https://www.tiktok.com/@abdinajibai?refer=embed">@abdinajibai</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>

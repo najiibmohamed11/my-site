@@ -7,8 +7,6 @@ heroImage: "../../assets/ai-history.png"
 
 ![AI History](../../assets/ai-history.png)
 
-<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@abdinajibmohamed12/video/7609347245212814613" data-video-id="7609347245212814613" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@abdinajibmohamed12" href="https://www.tiktok.com/@abdinajibmohamed12?refer=embed">@abdinajibmohamed12</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
-
 ## 2022 – 𝗔𝗵𝗮 𝗠𝗼𝗺𝗲𝗻𝘁
 
 Qarnigaan AI hormarka ugu weyn ee laga gaaray waxaa dhihi karnaa 2022, ee eheed markii company yar oo la dhaho OpenAI sii daayeen GPT-3.5. ChatGPT 100M oo users uu 1 bil gudaheeda ku helay, dadkii dhana weey la yaabeen awoodiisa, sababtoo ah 2022 ka hor AI hadee dadka maqlaan robot lee ku soo dhici jiray, badanaane AI ma soo dhaafi jirin research labs-ka.
@@ -38,3 +36,5 @@ Qof walbo oo AI ka shakisanay inuu code qori karin, I mean quality code, 2025 wu
 - Gemini CLI
 
 Sanadkaan sanad waali ayuu ahaay, gaar ahaan programming iyo agentic coding-ka.
+
+<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@abdinajibai/video/7609347245212814613" data-video-id="7609347245212814613" style="max-width: 605px;min-width: 325px;" > <section> <a target="_blank" title="@abdinajibai" href="https://www.tiktok.com/@abdinajibai?refer=embed">@abdinajibai</a> </section> </blockquote> <script async src="https://www.tiktok.com/embed.js"></script>
