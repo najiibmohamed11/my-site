@@ -1,0 +1,45 @@
+---
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+	src: ImageMetadata;
+	alt: string;
+}
+
+const { src, alt } = Astro.props;
+---
+
+<figure class:list={[{ portrait: src.height > src.width }]}>
+	<a href={src.src} aria-label={`Enlarge screenshot: ${alt}`}>
+		<img src={src.src} width={src.width} height={src.height} alt={alt} loading="lazy" decoding="async" />
+	</a>
+	<figcaption><slot /></figcaption>
+</figure>
+
+<style>
+	figure {
+		margin: 0;
+		scroll-snap-align: start;
+	}
+	a {
+		display: block;
+		border: none;
+		cursor: zoom-in;
+	}
+	img {
+		margin: 0;
+		width: 100%;
+		border-radius: 12px;
+		outline: 1px solid #ffffff30;
+		outline-offset: -1px;
+	}
+	.portrait img {
+		border-radius: 10% / 4.6%;
+	}
+	figcaption {
+		margin-top: 1rem;
+		font-size: 0.9rem;
+		line-height: 1.6;
+		color: #aaa;
+	}
+</style>

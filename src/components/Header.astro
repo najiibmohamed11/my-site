@@ -1,10 +1,14 @@
+---
+const { showCompany = true } = Astro.props;
+---
+
 <header class="site-header">
 	<nav class="nav-wrapper">
 		<div class="brand">
 			<a href="/" class="logo">Abdinajib</a>
-			<span class="company">
+			{showCompany && <span class="company">
 				Current at <a href="https://www.linkedin.com/company/pathway-solutions-ltd/posts/?feedView=all" target="_blank">Pathway Solutions</a>
-			</span>
+			</span>}
 		</div>
 
 
