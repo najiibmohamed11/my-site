@@ -1,0 +1,28 @@
+---
+import Project from '../../layouts/Project.astro';
+import Screen from '../../components/ProjectScreen.astro';
+import dashboard from '../../assets/evc-dashboard.webp';
+---
+
+<Project
+	id="evc-analyzer"
+	platform="Web · Next.js & TypeScript"
+	heroAlt="EVC Analyzer’s empty drop area for a Waafi activity PDF"
+>
+	<section>
+		<h2>Reading the totals</h2>
+		<Screen src={dashboard} alt="EVC Analyzer dashboard with fictional weekly transfers, a breakdown by transaction type and a searchable list of people">
+			Fictional data. The weekly bars show what came in and went out. The breakdown on the right groups payments by type.
+		</Screen>
+	</section>
+
+	<section>
+		<h2>From PDF to chart</h2>
+		<p>
+			I used Next.js to extract text from Waafi activity PDFs and TypeScript to turn each
+			transaction into a date, a sender or recipient, and amounts sent or received.
+			The charts and contact summaries use those same rows, so you can trace a total
+			back to individual payments.
+		</p>
+	</section>
+</Project>

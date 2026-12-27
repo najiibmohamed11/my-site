@@ -1,0 +1,40 @@
+---
+import Project from '../../layouts/Project.astro';
+import Screen from '../../components/ProjectScreen.astro';
+import review from '../../assets/kaafi/review.webp';
+import fallback from '../../assets/kaafi/fallback.webp';
+import history from '../../assets/kaafi/history.webp';
+---
+
+<Project
+	id="kaafi"
+	platform="iOS · SwiftUI"
+	video="/projects/kaafi.mp4"
+	heroAlt="Kaafi simulator walkthrough from merchant entry to a declined dial link and the copy option"
+>
+	<span slot="caption">16 seconds in the iOS simulator. The dial request is rejected in test mode. No SIM or real payment is involved.</span>
+
+	<section>
+		<h2>From review to record</h2>
+		<div class="screens">
+			<Screen src={review} alt="Kaafi review sheet with a sample merchant, amount and USSD code in test mode">
+				Check the merchant and amount together. Edit either before choosing Dial USSD.
+			</Screen>
+			<Screen src={fallback} alt="Prepared request with Copy code available after the simulated rejection">
+				If the link fails, copy the code for manual entry in Phone. The request stays marked as prepared.
+			</Screen>
+			<Screen src={history} alt="Dark mode history marked as sample data, with prepared and cancelled requests">
+				Only entries you mark as sent count toward the history totals. The carrier hasn’t verified them.
+			</Screen>
+		</div>
+	</section>
+
+	<section>
+		<h2>Where Kaafi hands off</h2>
+		<p>
+			I used the public iOS phone link for Dial USSD. Opening the link depends on iOS,
+			and I haven’t verified execution on a carrier network. Kaafi never asks for a PIN,
+			reads an account balance or confirms a payment.
+		</p>
+	</section>
+</Project>

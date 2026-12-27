@@ -1,9 +1,13 @@
 ---
 title: "Knowy"
-description: "Everybody in college was using AI to handle online quizzes, so I built Knowy to keep the fun in learning and challenge myself with a better quiz experience."
+studyOrder: 2
+description: "Live quizzes for iPhone and iPad that teachers can pause and resume."
 pubDate: "Sep 03 2025"
-heroImage: "../../assets/knowy.png"
-link: "http://quiz.abdinajib.dev/"
+updatedDate: "Dec 27 2026"
+heroImage: "../../assets/knowy/join.webp"
+link: "https://quiz.abdinajib.dev/"
 ---
 
-Knowy is a quiz app that lets you build, share, and take custom quizzes that feel honest to the way I learned in school. It keeps questions crisp, answers instant, and feedback constructive so dealing with AI-powered shortcuts feels unnecessary.
+If a teacher stops a timed quiz to explain a question, students shouldn’t lose time. I built Knowy’s native iPhone and iPad app so a single pause freezes the clock and hides the questions for the class.
+
+Students join with a six-character code, confirm each answer and get a receipt when the quiz reaches the server.

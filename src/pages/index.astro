@@ -10,7 +10,8 @@ const blogPosts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 const projects = (await getCollection('projects')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+	(a, b) => (a.data.studyOrder ?? Number.MAX_SAFE_INTEGER) - (b.data.studyOrder ?? Number.MAX_SAFE_INTEGER)
+		|| b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 
 ---
@@ -101,6 +102,7 @@ const projects = (await getCollection('projects')).sort(
 			}
 			.image-preview img {
 				display: block;
+				margin: 0;
 				width: 100%;
 				height: auto;
 				max-height: 250px;
@@ -153,27 +155,31 @@ const projects = (await getCollection('projects')).sort(
 	<body>
 		<Header />
 		<main>
-			<section class="content-section">
+			<section class="content-section" id="projects">
 				<span class="section-label">Projects</span>
 				<ul>
 					{
 						projects.map((item) => (
 							<li>
-								<a href={item.data.link || item.data.repo || '#'} target="_blank" class="title-link">
+								<a
+									href={item.data.studyOrder ? `/projects/${item.id}` : item.data.link || item.data.repo}
+									target={item.data.studyOrder ? undefined : '_blank'}
+									class="title-link"
+								>
 									<span class="title">{item.data.title}</span>
 									{item.data.description && (
 										<span class="project-desc">{item.data.description}</span>
 									)}
 									{item.data.heroImage && (
-										<div class="image-preview">
-											<img src={item.data.heroImage.src} alt={item.data.title} />
-										</div>
+										<span class="image-preview">
+											<img src={item.data.heroImage.src} alt="" loading="lazy" />
+										</span>
 									)}
 								</a>
 
 								<div class="meta">
 									<span class="date">
-										<FormattedDate date={item.data.pubDate} />
+										<FormattedDate date={item.data.updatedDate ?? item.data.pubDate} />
 									</span>
 								</div>
 							</li>

@@ -1,0 +1,73 @@
+---
+import Project from '../../layouts/Project.astro';
+import Screen from '../../components/ProjectScreen.astro';
+import choice from '../../assets/knowy/choice.webp';
+import paused from '../../assets/knowy/paused.webp';
+import receipt from '../../assets/knowy/receipt.webp';
+import dark from '../../assets/knowy/dark.webp';
+import ipad from '../../assets/knowy/ipad.webp';
+---
+
+<Project
+	id="knowy"
+	platform="iOS & iPadOS · SwiftUI"
+	heroAlt="Knowy join screen with six empty spaces for a teacher’s quiz code"
+>
+	<section>
+		<h2>Taking a quiz</h2>
+		<div class="screens">
+			<Screen src={choice} alt="Outer core selected in a multiple-choice question with a separate Confirm answer button">
+				Select an answer, then confirm it. A tap on the wrong option is easy to undo.
+			</Screen>
+			<Screen src={paused} alt="Teacher pause screen showing the remaining time and one recorded answer">
+				When the teacher pauses, the clock stops and the questions disappear. Students can still see their progress.
+			</Screen>
+			<Screen src={receipt} alt="Submission receipt for a fictional Earth Systems quiz with one answer awaiting review">
+				The receipt separates scored answers from written responses waiting for a teacher.
+			</Screen>
+		</div>
+	</section>
+
+	<section>
+		<h2>Keeping the class in sync</h2>
+		<p>
+			I used Convex’s Swift SDK to keep the SwiftUI screens in sync with the teacher’s
+			start, pause and resume controls. The iOS app runs against a local Convex backend
+			with fictional quizzes, separate from the public website.
+		</p>
+		<p>
+			Quizzes that require Apple’s Assessment Mode stay closed. I haven’t verified
+			device locking on a physical iPhone or iPad.
+		</p>
+	</section>
+
+	<section>
+		<h2>Two ways to read a question</h2>
+		<div class="devices">
+			<Screen src={dark} alt="Dark iPhone quiz with the selected answer highlighted in green">
+				On iPhone, the answer controls stay within thumb reach in light and dark mode.
+			</Screen>
+			<Screen src={ipad} alt="Landscape iPad with a numbered question list beside a longer science question">
+				On iPad, the question list sits beside the text so students can find unanswered questions without leaving the page.
+			</Screen>
+		</div>
+	</section>
+</Project>
+
+<style>
+	.devices {
+		display: grid;
+		grid-template-columns: 1fr 3.13fr;
+		gap: 1.5rem;
+	}
+	@media (max-width: 600px) {
+		.devices {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+		.devices :global(figure:first-child) {
+			width: min(76vw, 17rem);
+			justify-self: center;
+		}
+	}
+</style>
