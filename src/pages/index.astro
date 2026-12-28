@@ -9,7 +9,7 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 const blogPosts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
-const projects = (await getCollection('projects')).sort(
+const projects = (await getCollection('projects', ({ id }) => id !== 'kaafi')).sort(
 	(a, b) => (a.data.studyOrder ?? Number.MAX_SAFE_INTEGER) - (b.data.studyOrder ?? Number.MAX_SAFE_INTEGER)
 		|| b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
